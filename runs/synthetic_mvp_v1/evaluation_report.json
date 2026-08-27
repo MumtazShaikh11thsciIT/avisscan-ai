@@ -1,0 +1,2036 @@
+{
+  "checkpoint": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\best.pt",
+  "source": "synthetic_mvp",
+  "n_images": 200,
+  "threshold": 0.4931621253490448,
+  "predictions": [
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0004.png",
+      "patient_id": "P0004",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.004990304354578257,
+      "probability": 0.4987524449825287,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0007.png",
+      "patient_id": "P0007",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5349308252334595,
+      "probability": 0.3693675696849823,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0012.png",
+      "patient_id": "P0012",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.1016370877623558,
+      "probability": 0.4746125638484955,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0026.png",
+      "patient_id": "P0026",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5548127293586731,
+      "probability": 0.3647485375404358,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0028.png",
+      "patient_id": "P0028",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.03403982147574425,
+      "probability": 0.4914908707141876,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0031.png",
+      "patient_id": "P0031",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.09251471608877182,
+      "probability": 0.4768877923488617,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0033.png",
+      "patient_id": "P0033",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.13114652037620544,
+      "probability": 0.4672602713108063,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0045.png",
+      "patient_id": "P0045",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.541686475276947,
+      "probability": 0.36779534816741943,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0047.png",
+      "patient_id": "P0047",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.4918164908885956,
+      "probability": 0.3794657588005066,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0049.png",
+      "patient_id": "P0049",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.020439470186829567,
+      "probability": 0.4948902726173401,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0058.png",
+      "patient_id": "P0058",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.13882574439048767,
+      "probability": 0.4653491973876953,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0066.png",
+      "patient_id": "P0066",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.09774204343557358,
+      "probability": 0.47558391094207764,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0068.png",
+      "patient_id": "P0068",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5152561068534851,
+      "probability": 0.3739621639251709,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0072.png",
+      "patient_id": "P0072",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.553317666053772,
+      "probability": 0.36509501934051514,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0074.png",
+      "patient_id": "P0074",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5310549139976501,
+      "probability": 0.37027087807655334,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0081.png",
+      "patient_id": "P0081",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.09018846601247787,
+      "probability": 0.47746819257736206,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0082.png",
+      "patient_id": "P0082",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.08638664335012436,
+      "probability": 0.4784168004989624,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0090.png",
+      "patient_id": "P0090",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5513914227485657,
+      "probability": 0.3655416667461395,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0094.png",
+      "patient_id": "P0094",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.062207188457250595,
+      "probability": 0.4844532310962677,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0095.png",
+      "patient_id": "P0095",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.6159927248954773,
+      "probability": 0.35069337487220764,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0096.png",
+      "patient_id": "P0096",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.06278463453054428,
+      "probability": 0.48430901765823364,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0100.png",
+      "patient_id": "P0100",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.08765681833028793,
+      "probability": 0.47809985280036926,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0104.png",
+      "patient_id": "P0104",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.014630472287535667,
+      "probability": 0.5036575794219971,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0105.png",
+      "patient_id": "P0105",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.05167337879538536,
+      "probability": 0.4870845377445221,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0113.png",
+      "patient_id": "P0113",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.4884795844554901,
+      "probability": 0.38025179505348206,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0115.png",
+      "patient_id": "P0115",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5479206442832947,
+      "probability": 0.36634698510169983,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0118.png",
+      "patient_id": "P0118",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.0053085931576788425,
+      "probability": 0.49867287278175354,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0128.png",
+      "patient_id": "P0128",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.14044174551963806,
+      "probability": 0.4649471342563629,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0142.png",
+      "patient_id": "P0142",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.054745759814977646,
+      "probability": 0.486316978931427,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0143.png",
+      "patient_id": "P0143",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.04458114132285118,
+      "probability": 0.4888565242290497,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0147.png",
+      "patient_id": "P0147",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5509188771247864,
+      "probability": 0.3656512498855591,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0157.png",
+      "patient_id": "P0157",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5362946391105652,
+      "probability": 0.369049996137619,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0160.png",
+      "patient_id": "P0160",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.049837078899145126,
+      "probability": 0.4875433146953583,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0162.png",
+      "patient_id": "P0162",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5551633238792419,
+      "probability": 0.36466729640960693,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0164.png",
+      "patient_id": "P0164",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5273393988609314,
+      "probability": 0.3711376488208771,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0167.png",
+      "patient_id": "P0167",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5627948045730591,
+      "probability": 0.36290106177330017,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0168.png",
+      "patient_id": "P0168",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.02699228562414646,
+      "probability": 0.49325230717658997,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0176.png",
+      "patient_id": "P0176",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.01921156607568264,
+      "probability": 0.5048027634620667,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0197.png",
+      "patient_id": "P0197",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.12535592913627625,
+      "probability": 0.4687019884586334,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0204.png",
+      "patient_id": "P0204",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5458505749702454,
+      "probability": 0.3668276369571686,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0215.png",
+      "patient_id": "P0215",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.07110103219747543,
+      "probability": 0.4822322130203247,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0217.png",
+      "patient_id": "P0217",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.043942537158727646,
+      "probability": 0.4890161156654358,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0218.png",
+      "patient_id": "P0218",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.06409545987844467,
+      "probability": 0.4839816391468048,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0221.png",
+      "patient_id": "P0221",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5536215901374817,
+      "probability": 0.3650245666503906,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0224.png",
+      "patient_id": "P0224",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.4605550467967987,
+      "probability": 0.3868541717529297,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0225.png",
+      "patient_id": "P0225",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.09546037763357162,
+      "probability": 0.4761529862880707,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0226.png",
+      "patient_id": "P0226",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5142604112625122,
+      "probability": 0.37419530749320984,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0229.png",
+      "patient_id": "P0229",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.04692777618765831,
+      "probability": 0.48827019333839417,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0234.png",
+      "patient_id": "P0234",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5739325284957886,
+      "probability": 0.36032992601394653,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0235.png",
+      "patient_id": "P0235",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.04282649978995323,
+      "probability": 0.48929497599601746,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0239.png",
+      "patient_id": "P0239",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.014966452494263649,
+      "probability": 0.4962584674358368,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0251.png",
+      "patient_id": "P0251",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5472294688224792,
+      "probability": 0.3665074110031128,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0253.png",
+      "patient_id": "P0253",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5270842909812927,
+      "probability": 0.3711971938610077,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0258.png",
+      "patient_id": "P0258",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.040528926998376846,
+      "probability": 0.5101308226585388,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0270.png",
+      "patient_id": "P0270",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.013358986005187035,
+      "probability": 0.5033397078514099,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0271.png",
+      "patient_id": "P0271",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5691786408424377,
+      "probability": 0.36142638325691223,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0272.png",
+      "patient_id": "P0272",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.47687122225761414,
+      "probability": 0.382991224527359,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0274.png",
+      "patient_id": "P0274",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5939798951148987,
+      "probability": 0.35572218894958496,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0275.png",
+      "patient_id": "P0275",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5901089310646057,
+      "probability": 0.35660985112190247,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0277.png",
+      "patient_id": "P0277",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.06419821828603745,
+      "probability": 0.4839559495449066,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0282.png",
+      "patient_id": "P0282",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.00418428098782897,
+      "probability": 0.5010460615158081,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0285.png",
+      "patient_id": "P0285",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.474249929189682,
+      "probability": 0.3836108148097992,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0297.png",
+      "patient_id": "P0297",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5796298384666443,
+      "probability": 0.3590177595615387,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0301.png",
+      "patient_id": "P0301",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5903875827789307,
+      "probability": 0.35654592514038086,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0323.png",
+      "patient_id": "P0323",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.033805523067712784,
+      "probability": 0.5084505677223206,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0324.png",
+      "patient_id": "P0324",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5712146759033203,
+      "probability": 0.3609565794467926,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0333.png",
+      "patient_id": "P0333",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.04016682133078575,
+      "probability": 0.4899596571922302,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0345.png",
+      "patient_id": "P0345",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.03830799087882042,
+      "probability": 0.4904242157936096,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0349.png",
+      "patient_id": "P0349",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.03180631622672081,
+      "probability": 0.49204906821250916,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0353.png",
+      "patient_id": "P0353",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.019238675013184547,
+      "probability": 0.49519047141075134,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0364.png",
+      "patient_id": "P0364",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.4858948886394501,
+      "probability": 0.3808611035346985,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0368.png",
+      "patient_id": "P0368",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5465388894081116,
+      "probability": 0.366667777299881,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0371.png",
+      "patient_id": "P0371",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5337777733802795,
+      "probability": 0.3696362376213074,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0374.png",
+      "patient_id": "P0374",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.017650926485657692,
+      "probability": 0.49558740854263306,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0380.png",
+      "patient_id": "P0380",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.10162075608968735,
+      "probability": 0.4746166467666626,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0388.png",
+      "patient_id": "P0388",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5571637153625488,
+      "probability": 0.36420395970344543,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0389.png",
+      "patient_id": "P0389",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5629954934120178,
+      "probability": 0.36285465955734253,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0390.png",
+      "patient_id": "P0390",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.49396857619285583,
+      "probability": 0.37895911931991577,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0391.png",
+      "patient_id": "P0391",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5171423554420471,
+      "probability": 0.3735206723213196,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0395.png",
+      "patient_id": "P0395",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5254339575767517,
+      "probability": 0.3715824782848358,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0406.png",
+      "patient_id": "P0406",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5652162432670593,
+      "probability": 0.36234137415885925,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0409.png",
+      "patient_id": "P0409",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.07153495401144028,
+      "probability": 0.48212385177612305,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0411.png",
+      "patient_id": "P0411",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5040180087089539,
+      "probability": 0.3765968680381775,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0430.png",
+      "patient_id": "P0430",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.037580456584692,
+      "probability": 0.49060600996017456,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0433.png",
+      "patient_id": "P0433",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.10017748922109604,
+      "probability": 0.4749765396118164,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0439.png",
+      "patient_id": "P0439",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.08953448385000229,
+      "probability": 0.4776313006877899,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0446.png",
+      "patient_id": "P0446",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.0649397000670433,
+      "probability": 0.4837707579135895,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0460.png",
+      "patient_id": "P0460",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.03885933384299278,
+      "probability": 0.49028638005256653,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0465.png",
+      "patient_id": "P0465",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5722211599349976,
+      "probability": 0.36072444915771484,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0470.png",
+      "patient_id": "P0470",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5481488108634949,
+      "probability": 0.3662939965724945,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0471.png",
+      "patient_id": "P0471",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.10413440316915512,
+      "probability": 0.47398990392684937,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0474.png",
+      "patient_id": "P0474",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.07684823125600815,
+      "probability": 0.48079735040664673,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0480.png",
+      "patient_id": "P0480",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.028672778978943825,
+      "probability": 0.4928323030471802,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0506.png",
+      "patient_id": "P0506",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.510652482509613,
+      "probability": 0.37504059076309204,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0512.png",
+      "patient_id": "P0512",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5156897902488708,
+      "probability": 0.3738606870174408,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0518.png",
+      "patient_id": "P0518",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5108386874198914,
+      "probability": 0.37499693036079407,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0522.png",
+      "patient_id": "P0522",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.039169277995824814,
+      "probability": 0.4902089238166809,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0542.png",
+      "patient_id": "P0542",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5508923530578613,
+      "probability": 0.36565741896629333,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0547.png",
+      "patient_id": "P0547",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5567516088485718,
+      "probability": 0.3642994165420532,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0550.png",
+      "patient_id": "P0550",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.019061768427491188,
+      "probability": 0.4952346980571747,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0552.png",
+      "patient_id": "P0552",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5500803589820862,
+      "probability": 0.36584576964378357,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0559.png",
+      "patient_id": "P0559",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5725665092468262,
+      "probability": 0.3606448173522949,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0566.png",
+      "patient_id": "P0566",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.06492992490530014,
+      "probability": 0.48377320170402527,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0567.png",
+      "patient_id": "P0567",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.02954503335058689,
+      "probability": 0.4926142692565918,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0571.png",
+      "patient_id": "P0571",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5221982598304749,
+      "probability": 0.37233835458755493,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0575.png",
+      "patient_id": "P0575",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5620133280754089,
+      "probability": 0.36308175325393677,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0581.png",
+      "patient_id": "P0581",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.027716433629393578,
+      "probability": 0.5069286823272705,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0592.png",
+      "patient_id": "P0592",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5760480761528015,
+      "probability": 0.359842449426651,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0598.png",
+      "patient_id": "P0598",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5568231344223022,
+      "probability": 0.36428284645080566,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0599.png",
+      "patient_id": "P0599",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.597320556640625,
+      "probability": 0.3549569547176361,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0604.png",
+      "patient_id": "P0604",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.038016047328710556,
+      "probability": 0.4904971718788147,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0605.png",
+      "patient_id": "P0605",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.49928924441337585,
+      "probability": 0.37770771980285645,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0611.png",
+      "patient_id": "P0611",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.07817479223012924,
+      "probability": 0.48046624660491943,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0617.png",
+      "patient_id": "P0617",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.03672298416495323,
+      "probability": 0.4908203184604645,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0619.png",
+      "patient_id": "P0619",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5502944588661194,
+      "probability": 0.3657960891723633,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0624.png",
+      "patient_id": "P0624",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.0411357544362545,
+      "probability": 0.4897174835205078,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0634.png",
+      "patient_id": "P0634",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.04839393123984337,
+      "probability": 0.487903892993927,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0643.png",
+      "patient_id": "P0643",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.0320109985768795,
+      "probability": 0.49199792742729187,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0644.png",
+      "patient_id": "P0644",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.11587794870138168,
+      "probability": 0.47106289863586426,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0651.png",
+      "patient_id": "P0651",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5820745825767517,
+      "probability": 0.3584553599357605,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0655.png",
+      "patient_id": "P0655",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5300893187522888,
+      "probability": 0.37049606442451477,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0656.png",
+      "patient_id": "P0656",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.13893195986747742,
+      "probability": 0.4653227627277374,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0657.png",
+      "patient_id": "P0657",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5185021758079529,
+      "probability": 0.37320253252983093,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0659.png",
+      "patient_id": "P0659",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.006419862154871225,
+      "probability": 0.49839499592781067,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0664.png",
+      "patient_id": "P0664",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5558524131774902,
+      "probability": 0.3645077049732208,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0666.png",
+      "patient_id": "P0666",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.027694666758179665,
+      "probability": 0.49307674169540405,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0672.png",
+      "patient_id": "P0672",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.044307079166173935,
+      "probability": 0.488925039768219,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0678.png",
+      "patient_id": "P0678",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.550532877445221,
+      "probability": 0.3657407760620117,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0687.png",
+      "patient_id": "P0687",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.0336054228246212,
+      "probability": 0.4915994703769684,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0693.png",
+      "patient_id": "P0693",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5568349361419678,
+      "probability": 0.364280104637146,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0697.png",
+      "patient_id": "P0697",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5150076746940613,
+      "probability": 0.37402036786079407,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0699.png",
+      "patient_id": "P0699",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5268749594688416,
+      "probability": 0.3712460398674011,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0700.png",
+      "patient_id": "P0700",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.006281817797571421,
+      "probability": 0.498429536819458,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0702.png",
+      "patient_id": "P0702",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5559989809989929,
+      "probability": 0.36447373032569885,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0705.png",
+      "patient_id": "P0705",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5162697434425354,
+      "probability": 0.37372487783432007,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0715.png",
+      "patient_id": "P0715",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.49866899847984314,
+      "probability": 0.37785351276397705,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0719.png",
+      "patient_id": "P0719",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5818930268287659,
+      "probability": 0.35849714279174805,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0722.png",
+      "patient_id": "P0722",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5462388396263123,
+      "probability": 0.3667374849319458,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0734.png",
+      "patient_id": "P0734",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.06659599393606186,
+      "probability": 0.48335719108581543,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0736.png",
+      "patient_id": "P0736",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5071467757225037,
+      "probability": 0.37586262822151184,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0737.png",
+      "patient_id": "P0737",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5386911034584045,
+      "probability": 0.36849212646484375,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0739.png",
+      "patient_id": "P0739",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5543884634971619,
+      "probability": 0.3648468255996704,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0740.png",
+      "patient_id": "P0740",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5194804072380066,
+      "probability": 0.372973769903183,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0747.png",
+      "patient_id": "P0747",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.045604195445775986,
+      "probability": 0.4886009395122528,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0748.png",
+      "patient_id": "P0748",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.0501539371907711,
+      "probability": 0.4874641001224518,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0755.png",
+      "patient_id": "P0755",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.0020842901431024075,
+      "probability": 0.5005210638046265,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0759.png",
+      "patient_id": "P0759",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.10093649476766586,
+      "probability": 0.47478726506233215,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0760.png",
+      "patient_id": "P0760",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5159723162651062,
+      "probability": 0.3737944960594177,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0763.png",
+      "patient_id": "P0763",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.12212809175252914,
+      "probability": 0.4695058763027191,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0765.png",
+      "patient_id": "P0765",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5246197581291199,
+      "probability": 0.3717726171016693,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0769.png",
+      "patient_id": "P0769",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.02253195084631443,
+      "probability": 0.4943672716617584,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0774.png",
+      "patient_id": "P0774",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.524739682674408,
+      "probability": 0.3717446029186249,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0778.png",
+      "patient_id": "P0778",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.08320149034261703,
+      "probability": 0.47921162843704224,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0782.png",
+      "patient_id": "P0782",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.07293304055929184,
+      "probability": 0.48177480697631836,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0787.png",
+      "patient_id": "P0787",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.05092689022421837,
+      "probability": 0.4872710108757019,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0788.png",
+      "patient_id": "P0788",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5253676772117615,
+      "probability": 0.37159794569015503,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0792.png",
+      "patient_id": "P0792",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.11249979585409164,
+      "probability": 0.4719046950340271,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0795.png",
+      "patient_id": "P0795",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.013765370473265648,
+      "probability": 0.5034412741661072,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0812.png",
+      "patient_id": "P0812",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.029378091916441917,
+      "probability": 0.5073440074920654,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0825.png",
+      "patient_id": "P0825",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.0845009908080101,
+      "probability": 0.47888731956481934,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0826.png",
+      "patient_id": "P0826",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.48016664385795593,
+      "probability": 0.3822127878665924,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0827.png",
+      "patient_id": "P0827",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5393934845924377,
+      "probability": 0.36832869052886963,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0829.png",
+      "patient_id": "P0829",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.061456527560949326,
+      "probability": 0.4846406877040863,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0831.png",
+      "patient_id": "P0831",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.0040673366747796535,
+      "probability": 0.5010168552398682,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0842.png",
+      "patient_id": "P0842",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5567945837974548,
+      "probability": 0.36428943276405334,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0850.png",
+      "patient_id": "P0850",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5727571845054626,
+      "probability": 0.36060085892677307,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0855.png",
+      "patient_id": "P0855",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.07094677537679672,
+      "probability": 0.4822707772254944,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0864.png",
+      "patient_id": "P0864",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5385448336601257,
+      "probability": 0.3685261607170105,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0868.png",
+      "patient_id": "P0868",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5624502301216125,
+      "probability": 0.3629807233810425,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0876.png",
+      "patient_id": "P0876",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5237181782722473,
+      "probability": 0.37198320031166077,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0882.png",
+      "patient_id": "P0882",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5358940958976746,
+      "probability": 0.3691432476043701,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0883.png",
+      "patient_id": "P0883",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.016255343332886696,
+      "probability": 0.49593624472618103,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0888.png",
+      "patient_id": "P0888",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5113471150398254,
+      "probability": 0.37487778067588806,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0891.png",
+      "patient_id": "P0891",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.04208346828818321,
+      "probability": 0.4894806742668152,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0900.png",
+      "patient_id": "P0900",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5758928060531616,
+      "probability": 0.35987818241119385,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0907.png",
+      "patient_id": "P0907",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.06340774148702621,
+      "probability": 0.4841533899307251,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0908.png",
+      "patient_id": "P0908",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.09022840112447739,
+      "probability": 0.4774581789970398,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0909.png",
+      "patient_id": "P0909",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5520797967910767,
+      "probability": 0.36538198590278625,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0914.png",
+      "patient_id": "P0914",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.014866197481751442,
+      "probability": 0.49628353118896484,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0926.png",
+      "patient_id": "P0926",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5648906230926514,
+      "probability": 0.3624166250228882,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0931.png",
+      "patient_id": "P0931",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.020026767626404762,
+      "probability": 0.4949934780597687,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0932.png",
+      "patient_id": "P0932",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.6061111092567444,
+      "probability": 0.35294678807258606,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0937.png",
+      "patient_id": "P0937",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.03627690300345421,
+      "probability": 0.49093174934387207,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0948.png",
+      "patient_id": "P0948",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.4814305007457733,
+      "probability": 0.3819144070148468,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0955.png",
+      "patient_id": "P0955",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.06846388429403305,
+      "probability": 0.4828907549381256,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0956.png",
+      "patient_id": "P0956",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5215858817100525,
+      "probability": 0.37248149514198303,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0957.png",
+      "patient_id": "P0957",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.01591714657843113,
+      "probability": 0.49602076411247253,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0959.png",
+      "patient_id": "P0959",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5814627408981323,
+      "probability": 0.3585960865020752,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0964.png",
+      "patient_id": "P0964",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.009503757581114769,
+      "probability": 0.5023759603500366,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0965.png",
+      "patient_id": "P0965",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5256907343864441,
+      "probability": 0.3715224862098694,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0971.png",
+      "patient_id": "P0971",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": 0.005217110272496939,
+      "probability": 0.5013042688369751,
+      "referral": true,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0975.png",
+      "patient_id": "P0975",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.11552520841360092,
+      "probability": 0.47115078568458557,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0979.png",
+      "patient_id": "P0979",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5786616206169128,
+      "probability": 0.3592405915260315,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0983.png",
+      "patient_id": "P0983",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5320525765419006,
+      "probability": 0.3700382709503174,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0984.png",
+      "patient_id": "P0984",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5391783714294434,
+      "probability": 0.36837872862815857,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0987.png",
+      "patient_id": "P0987",
+      "original_label": 2,
+      "referral_label": 1,
+      "logit": -0.06011005863547325,
+      "probability": 0.48497697710990906,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0991.png",
+      "patient_id": "P0991",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5476264953613281,
+      "probability": 0.36641523241996765,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0993.png",
+      "patient_id": "P0993",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5084176659584045,
+      "probability": 0.3755645453929901,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0995.png",
+      "patient_id": "P0995",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5229647755622864,
+      "probability": 0.3721592426300049,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    },
+    {
+      "image_path": "C:\\Users\\HP\\aviscan\\runs\\synthetic_mvp_v1\\data\\images\\P0999.png",
+      "patient_id": "P0999",
+      "original_label": 0,
+      "referral_label": 0,
+      "logit": -0.5332359671592712,
+      "probability": 0.36976245045661926,
+      "referral": false,
+      "threshold": 0.4931621253490448
+    }
+  ],
+  "metrics": {
+    "sensitivity": 0.2857142857142857,
+    "recall": 0.2857142857142857,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "f1": 0.4444444444444445,
+    "accuracy": 0.65,
+    "confusion_matrix": [
+      [
+        102,
+        0
+      ],
+      [
+        70,
+        28
+      ]
+    ],
+    "threshold": 0.4931621253490448,
+    "n_pos": 98,
+    "n_neg": 102,
+    "n": 200,
+    "tp": 28,
+    "fp": 0,
+    "fn": 70,
+    "tn": 102,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0
+  }
+}

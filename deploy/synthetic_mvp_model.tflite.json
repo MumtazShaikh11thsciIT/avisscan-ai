@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "phase": 9,
+  "threshold": 0.4931621253490448,
+  "checkpoint_threshold": 0.4931621253490448,
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "dtype": "float32",
+    "quant_scales": []
+  },
+  "output": {
+    "name": "logits",
+    "shape": [
+      1,
+      1
+    ],
+    "dtype": "float32",
+    "quant_scales": []
+  },
+  "dataset": "synthetic_mvp"
+}
